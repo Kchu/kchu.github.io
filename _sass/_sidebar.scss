@@ -85,13 +85,14 @@
   img {
     width: 100%;
     max-width: 250px;
-    aspect-ratio: 1;
+    aspect-ratio: 2 / 3; // portrait 3:2
     object-fit: cover;
     border-radius: 6px;
 
     @include breakpoint($large) {
       padding: 3px;
       border: 1px solid $border-color;
+      border-radius: 20px;
     }
   }
 }
